@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - H-Supply Vision</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <div class="login-box">
+            <div class="logo">
+                <h2>🏥 H-Supply Vision</h2>
+                <p>Plataforma de Gestão Hospitalar</p>
+            </div>
+            
+            <form onsubmit="event.preventDefault(); fazerLogin();">
+                <div class="input-group">
+                    <label>Usuário</label>
+                    <input type="text" id="username" placeholder="Digite seu usuário" autocomplete="off">
+                </div>
+                
+                <div class="input-group">
+                    <label>Senha</label>
+                    <input type="password" id="password" placeholder="Digite sua senha">
+                </div>
+                
+                <button type="submit" class="btn-login">Entrar no Sistema</button>
+                
+                <div class="info-login">
+                    <small>⚠️ Ambiente de Demonstração</small><br>
+                    <small>Use: admin / 123</small>
+                </div>
+            </form>
+        </div>
+        
+        <div class="login-footer">
+            <p>© 2024 H-Supply Vision - Todos os direitos reservados</p>
+        </div>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
